@@ -24,6 +24,7 @@ export function TourCard({ tour, index, className, featured }: TourCardProps) {
           <Photo
             src={tour.hero.src}
             alt={tour.hero.alt}
+            position={tour.hero.position}
             sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
             className="transition-transform duration-700 group-hover:scale-[1.03]"
           />
