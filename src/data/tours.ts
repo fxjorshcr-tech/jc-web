@@ -3,6 +3,8 @@ export interface TourImage {
   src: string;
   alt: string;
   caption?: string;
+  /** Focal point kept in view when the photo is cropped (CSS object-position, e.g. "63% 65%"). Defaults to the center. */
+  position?: string;
 }
 
 export type TourStatus = "available" | "coming-soon";
@@ -166,7 +168,11 @@ export const tours: Tour[] = [
     notes: [
       "You may also have the opportunity to make purchases of products made at this sustainable farm when available. Small change is recommended.",
     ],
-    hero: { src: "tours/lets-get-local/hero.jpg", alt: "Breakfast with guests at Finca Los Tres Higuerones" },
+    hero: {
+      src: "tours/lets-get-local/hero.jpg",
+      alt: "A visiting family with their hosts beside the long wooden table at Finca Los Tres Higuerones",
+      position: "63% 65%",
+    },
     gallery: [
       { src: "tours/lets-get-local/farm.jpg", alt: "Finca Los Tres Higuerones, the family farm visited on Let's Get Local", caption: "Finca Los Tres Higuerones" },
       { src: "tours/lets-get-local/trapiche.jpg", alt: "Manual sugar cane press (trapiche) at the organic farm", caption: "Manual Trapiche – Organic Farm" },
@@ -177,7 +183,7 @@ export const tours: Tour[] = [
     status: "available",
     suitableForSmallChildren: true,
     duration: "PT4H",
-    pricing: { per: "person", withPickup: 105, pickupAreas: PICKUP_ALL, ownTransport: { price: 50, guideOnly: true } },
+    pricing: { per: "person", withPickup: 125, pickupAreas: PICKUP_ALL, ownTransport: { price: 50, guideOnly: true } },
   },
   {
     slug: "finca-el-paraiso-atv",

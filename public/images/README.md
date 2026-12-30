@@ -54,7 +54,7 @@ Hero = 2000 × 1250 landscape; gallery = any orientation, 2000 px on the long ed
 | `tours/curu-nature-escape/beach.jpg` | 1600 × 1200 | Quiet beach at the end of the Curu trail |
 | `tours/curu-nature-escape/halloween-crab.jpg` | 1600 × 1200 | Halloween crab on the forest floor in Curu |
 | `tours/curu-nature-escape/fishing-village.jpg` | 1600 × 1200 | Fishing boats in the village near Curu |
-| `tours/lets-get-local/hero.jpg` | 2000 × 1250 (landscape) | Breakfast with guests at Finca Los Tres Higuerones |
+| `tours/lets-get-local/hero.jpg` | 2000 × 1250 (landscape) | A visiting family with their hosts at Finca Los Tres Higuerones |
 | `tours/lets-get-local/farm.jpg` | 1600 × 1200 | Finca Los Tres Higuerones |
 | `tours/lets-get-local/trapiche.jpg` | 1600 × 1200 | Manual sugar cane press (trapiche) at the organic farm |
 | `tours/lets-get-local/traditional-cooking.jpg` | 1600 × 1200 | Traditional cooking demonstration at the farm |
@@ -122,7 +122,7 @@ Each post has a 16:9 cover plus a few inline photos (3:2). Current posts and the
 | Curu Wildlife Refuge guide | `blog/curu-wildlife-refuge-guide/cover-mangrove-bridge.jpg` | `tours/curu-nature-escape/hero.jpg`, `group-on-the-trail.jpg`, `estuary-mouth.jpg` |
 | Night hike (Nocturno) | `tours/nocturno-night-journey/hero.jpg` | `tours/nocturno-night-journey/01.jpg`, `02.jpg`, `blog/night-hike-montezuma-nocturno/dusk-over-the-pacific.jpg` |
 | Best time to visit Montezuma | `blog/best-time-to-visit-montezuma/cover-beach-sunset.jpg` | `dry-season-coastline.jpg`, `green-season-river.jpg`, `forest-trail.jpg`, `gulf-sunset-swim.jpg` |
-| Family farm (Let's Get Local) | `tours/lets-get-local/hero.jpg` | `tours/lets-get-local/13.jpg`, `08.jpg`, `05.jpg`, `blog/lets-get-local-family-farm/river-crossing.jpg` |
+| Family farm (Let's Get Local) | `tours/lets-get-local/breakfast.jpg` | `tours/lets-get-local/13.jpg`, `08.jpg`, `05.jpg`, `blog/lets-get-local-family-farm/river-crossing.jpg` |
 
 Photos that would make these posts stronger (drop them in and update `src/data/posts.ts`):
 - Santa Teresa: Playa Hermosa at low tide, Malpaís tide pools, the Cabo Blanco trail, the Cabuya cemetery island.

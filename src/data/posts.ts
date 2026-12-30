@@ -904,7 +904,7 @@ export const posts: BlogPost[] = [
     excerpt:
       "Coffee brewed in a cloth filter, sugar cane pressed by hand, oxen, chickens and a meal you help cook: a visit to Finca Los Tres Higuerones, a working family farm near Montezuma.",
     category: "Culture",
-    cover: "tours/lets-get-local/hero.jpg",
+    cover: "tours/lets-get-local/breakfast.jpg",
     coverAlt: "Guests sharing a farm breakfast of gallo pinto, eggs and coffee at a long wooden table at Finca Los Tres Higuerones",
     quickAnswer:
       "Let's Get Local is a four-hour visit to Finca Los Tres Higuerones, a working family farm on the southern Nicoya Peninsula. You brew coffee the traditional way, press sugar cane juice by hand, meet the dairy cows, oxen and poultry, see how the family makes organic soap, and help prepare a light meal. It runs 7:30 to 11:30 am or 12:30 to 4:30 pm, any day on request, and suits all ages.",

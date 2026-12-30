@@ -121,7 +121,7 @@ export default async function TourPage({ params }: { params: Promise<Params> }) 
       {/* Hero */}
       <section className="relative isolate overflow-hidden bg-moss text-cream">
         <div className="relative aspect-[4/5] sm:aspect-[16/9] lg:aspect-[21/9]">
-          <Photo src={tour.hero.src} alt={tour.hero.alt} priority sizes="100vw" align="top" />
+          <Photo src={tour.hero.src} alt={tour.hero.alt} position={tour.hero.position} priority sizes="100vw" align="top" />
           <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/30 to-transparent" />
         </div>
         <div className="container-site absolute inset-x-0 bottom-0 pb-10 sm:pb-14">

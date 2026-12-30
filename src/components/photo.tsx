@@ -14,6 +14,8 @@ interface PhotoProps {
   compact?: boolean;
   /** Placeholder label position while the photo is missing. */
   align?: "center" | "top";
+  /** Focal point kept in view when the photo is cropped (CSS object-position). Defaults to the center. */
+  position?: string;
 }
 
 /** True when the file is in /public/images. Server-only. */
@@ -29,7 +31,7 @@ export function photoExists(src: string) {
  * Server component. Renders the real photo with next/image once the file exists in /public/images,
  * otherwise a placeholder (labelled with the expected file name in development only). The wrapping element must be `relative` with a fixed aspect ratio.
  */
-export function Photo({ src, alt, className, sizes = "100vw", priority, compact, align }: PhotoProps) {
+export function Photo({ src, alt, className, sizes = "100vw", priority, compact, align, position }: PhotoProps) {
   if (photoExists(src)) {
     return (
       <Image
@@ -39,6 +41,7 @@ export function Photo({ src, alt, className, sizes = "100vw", priority, compact,
         sizes={sizes}
         priority={priority}
         className={cn("object-cover", className)}
+        style={position ? { objectPosition: position } : undefined}
       />
     );
   }

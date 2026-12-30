@@ -37,7 +37,7 @@ export default function ToursPage() {
             <li key={tour.slug} className="grid gap-8 py-14 lg:grid-cols-12 lg:items-center sm:py-20">
               <div className={cn("lg:col-span-6", i % 2 === 1 && "lg:order-2 lg:col-start-7")}>
                 <Link href={`/tours/${tour.slug}`} className="relative block aspect-[4/3] overflow-hidden rounded-xl" aria-label={tour.name}>
-                  <Photo src={tour.hero.src} alt={tour.hero.alt} sizes="(min-width: 1024px) 50vw, 100vw" />
+                  <Photo src={tour.hero.src} alt={tour.hero.alt} position={tour.hero.position} sizes="(min-width: 1024px) 50vw, 100vw" />
                 </Link>
               </div>
               <div className={cn("lg:col-span-5", i % 2 === 1 ? "lg:col-start-1 lg:row-start-1" : "lg:col-start-8")}>
